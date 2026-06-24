@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>글 보기</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/theme.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <header>
+    <a class="site-title" href="index.html">My Blog</a>
+    <button id="theme-toggle" class="theme-toggle" aria-label="다크모드 전환"></button>
+  </header>
+
+  <main class="container">
+    <div class="post-header">
+      <a class="back-link" href="index.html">&larr; 목록으로</a>
+      <h1 id="post-title">불러오는 중...</h1>
+      <div id="post-date" class="post-date"></div>
+    </div>
+    <article id="post-content" class="post-content"></article>
+  </main>
+
+  <footer>© 2026 My Blog</footer>
+
+  <script src="js/post.js"></script>
+</body>
+</html>

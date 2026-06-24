@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>새 글 쓰기</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="site-title" href="index.html">My Blog</a>
+    <button id="theme-toggle" class="theme-toggle" aria-label="다크모드 전환"></button>
+  </header>
+
+  <main class="container">
+    <div class="post-header">
+      <a class="back-link" href="index.html">&larr; 목록으로</a>
+      <h1>새 글 쓰기</h1>
+    </div>
+
+    <p id="support-warning" class="empty-state" hidden>
+      이 기능은 Chrome 또는 Edge 브라우저에서만 사용할 수 있습니다.
+    </p>
+
+    <div id="write-form">
+      <p class="form-hint">
+        먼저 이 블로그 폴더(my-blog)를 선택해주세요. 글을 저장하면 posts 폴더에 파일이 만들어지고
+        목록도 자동으로 갱신됩니다.
+      </p>
+      <button id="pick-folder" class="btn-primary">폴더 선택</button>
+      <p id="folder-status" class="form-hint"></p>
+
+      <form id="post-form">
+        <label class="form-label" for="title">제목</label>
+        <input id="title" class="form-input" type="text" required />
+
+        <label class="form-label" for="date">날짜</label>
+        <input id="date" class="form-input" type="date" required />
+
+        <label class="form-label" for="content">본문 (마크다운)</label>
+        <textarea id="content" class="form-textarea" rows="14" required></textarea>
+
+        <button id="save-button" class="btn-primary" type="submit" disabled>저장하기</button>
+      </form>
+
+      <p id="save-status" class="form-hint"></p>
+    </div>
+  </main>
+
+  <footer>© 2026 My Blog</footer>
+
+  <script src="js/write.js"></script>
+</body>
+</html>
