@@ -193,6 +193,82 @@ main {
   padding: 60px 20px;
 }
 
+.app-section {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 1rem;
+  letter-spacing: 1px;
+  color: var(--accent-secondary);
+  text-shadow: var(--glow-sm);
+  margin: 0 0 16px;
+  text-transform: uppercase;
+}
+
+.app-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.app-card {
+  position: relative;
+  display: block;
+  text-decoration: none;
+  color: var(--text-color);
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.app-card:hover {
+  box-shadow: var(--glow-md);
+  transform: translateY(-2px);
+}
+
+.app-preview {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border-bottom: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.app-preview iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  transform: scale(0.5);
+  transform-origin: top left;
+  border: none;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.app-info {
+  padding: 16px 20px;
+}
+
+.app-info h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  color: var(--accent-color);
+  text-shadow: var(--glow-sm);
+}
+
+.app-info p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
 /* 글 본문 페이지 */
 .post-header {
   margin-bottom: 32px;
